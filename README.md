@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm SprocketCruz
 
-<!--
-**SprocketCruz/SprocketCruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Haskell
 
-Here are some ideas to get you started:
+I'm a test automation engineer. Keep calm and refactor. Writing from Bristol, UK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Native Spanish, conversational Bulgarian
+
+## Toolbox
+
+- TypeScript & React, PHP, Python, Python & Django, Go, Kotlin & Android
+
+## Who am I
+
+- ⚡ Enjoys fantasy books
+- 🔭 Currently building an open-source library
+- 🌱 Learning Italian and Mandarin
+- 💬 Ask me about CLI design
+
+## Beyond code
+
+- Enjoys films
+- Will happily debate editor themes
+
+## Fun fact
+
+- ⚡ I have a folder called misc that I never open.
